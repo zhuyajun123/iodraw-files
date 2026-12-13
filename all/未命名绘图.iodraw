@@ -12,7 +12,7 @@
         <mxCell id="e43fUGYPoUlNVYC5QWyU-2" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;config.ini&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="100" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="e43fUGYPoUlNVYC5QWyU-5" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;config.ini&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="e43fUGYPoUlNVYC5QWyU-5" value="&lt;span style=&quot;font-size: 19px;&quot;&gt;Control&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="240" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
